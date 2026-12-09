@@ -1,0 +1,8 @@
+
+Flask
+flask-cors
+numpy
+opencv-python
+requests
+twilio
+RPi.GPIO
