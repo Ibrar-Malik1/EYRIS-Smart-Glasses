@@ -1,4 +1,3 @@
-
 from flask import Flask, jsonify
 from flask_cors import CORS
 
@@ -14,7 +13,9 @@ import atexit
 
 from pathlib import Path
 from twilio.rest import Client
+from dotenv import load_dotenv
 
+load_dotenv()
 
 # =====================================
 # APPLICATION CONFIGURATION

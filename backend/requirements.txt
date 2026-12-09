@@ -6,3 +6,4 @@ opencv-python
 requests
 twilio
 RPi.GPIO
+python-dotenv==1.2.4
