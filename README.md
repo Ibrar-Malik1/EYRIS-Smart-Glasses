@@ -33,7 +33,7 @@ The EYRIS system consists of three main components:
 
 ### Architecture Diagram
 
-
+![EYRIS System Architecture](docs/architecture_diagram.jpg)
 
 ## 🔧 Hardware Components
 
@@ -67,7 +67,7 @@ The buttons use internal pull-up resistors (`GPIO.PUD_UP`) and are activated whe
 
 ### Circuit Diagram
 
-
+![EYRIS Circuit Diagram](hardware/circuit_diagram.png)
 
 ## 💻 Technologies Used
 
@@ -228,7 +228,14 @@ Replace `<RASPBERRY_PI_IP>` with the Raspberry Pi's actual network IP address.
 
 The following screenshots document the EYRIS mobile application and project implementation.
 
-
+![Screenshot 1](docs/screen_shots/Picture2.jpg)
+![Screenshot 2](docs/screen_shots/Picture3.jpg)
+![Screenshot 3](docs/screen_shots/Picture4.jpg)
+![Screenshot 4](docs/screen_shots/Picture5.jpg)
+![Screenshot 5](docs/screen_shots/Picture6.jpg)
+![Screenshot 6](docs/screen_shots/Picture7.jpg)
+![Screenshot 7](docs/screen_shots/Picture8.jpg)
+![Screenshot 8](docs/screen_shots/Picture9.jpg)
 
 
 
